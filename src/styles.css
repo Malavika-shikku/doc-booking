@@ -1,0 +1,18 @@
+:root{--brand:#0b3b7a;--accent:#00a35a}
+body{background:#f8f9fa}
+.navbar-brand{font-weight:700}
+.card-hover{transition:transform .12s ease, box-shadow .12s ease}
+.card-hover:hover{transform:translateY(-6px); box-shadow:0 10px 22px rgba(0,0,0,.08)}
+.btn-brand{background:var(--accent);color:#fff;border:none}
+.carousel-caption h5, .carousel-caption p{ text-shadow: 0 2px 4px rgba(0,0,0,.6); }
+.navbar-custom{ background-color: #1e064a !important;}
+
+.footer-links a {
+  text-decoration: none;  
+  color: #b076a2;
+          
+}
+
+.footer-links a:hover {
+  color: #a994a7;         
+}
